@@ -1,0 +1,46 @@
+{
+  "kind": "build_request",
+  "title": "Change Megacalc color scheme to blue and yellow",
+  "projectName": "Megacalc",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "text": "Restyle the Megacalc UI with a blue and yellow color scheme: replace the current neon-cyan/green dark palette with deep blue tones (navy/midnight blue) for backgrounds and panels, and bright yellow/amber accents for buttons, highlights, active states, neon glow effects, and interactive elements. Update CSS custom properties in frontend/src/index.css, Tailwind color tokens in frontend/tailwind.config.js, and all component-level Tailwind classes in ScientificCalculator.tsx, GraphingPanel.tsx, GraphHistory.tsx, and App.tsx to reflect the new palette consistently.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-4"
+        ],
+        "quotes": [
+          "Modificar color de la calculadora a mezcla de colores azul y amarillo"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The app background uses deep blue (navy or midnight blue) tones instead of the previous charcoal/green palette.",
+        "Accent colors for buttons, highlights, borders, and glow effects use yellow or amber instead of cyan/green.",
+        "Calculator buttons display blue backgrounds with yellow text or yellow backgrounds with blue text consistently.",
+        "Hover and press states on buttons use blue/yellow variants (e.g., lighter blue on hover, deeper yellow on press).",
+        "The graphing panel axis lines, gridlines, and curve colors are updated to fit the blue/yellow theme.",
+        "The history panel header and entry highlights use the new blue/yellow palette.",
+        "No cyan or green accent colors remain visible anywhere in the UI."
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify files under frontend/src/hooks/ (immutable paths).",
+    "Do not modify frontend/src/components/ui/ (immutable paths).",
+    "Do not alter backend logic or data models."
+  ],
+  "nonGoals": [
+    "Adding new calculator features or functions.",
+    "Changing the overall layout or component structure.",
+    "Switching from dark mode to light mode."
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract math/grid background with deep navy blue tones and yellow geometric grid lines on a dark background (math-grid-bg-blue-yellow.dim_1920x1080.png)"
+    ],
+    "edits": []
+  }
+}

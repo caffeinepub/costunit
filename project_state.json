@@ -1,0 +1,101 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "A scientific graphing calculator app called Megacalc.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Abstract math/grid background with deep navy blue tones and yellow geometric grid lines on a dark background (math-grid-bg-blue-yellow.dim_1920x1080.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-unit-cost-calculator-that-accepts-total-cost-quantity-and-unit-label-as-inputs-then-computes-and-displays-the-unit-cost-total-cost-quantity-formatted-to-two-decimal-places",
+      "title": "Create a unit cost calculator that accepts total cost, quantity, and unit label as inputs, then computes and displays the unit cost (total cost ÷ quantity) formatted to two decimal places.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-scrollable-history-list-of-past-unit-cost-calculations-fetched-from-the-backend-showing-total-cost-quantity-unit-label-computed-unit-cost-and-date-time-for-each-entry",
+      "title": "Display a scrollable history list of past unit cost calculations fetched from the backend, showing total cost, quantity, unit label, computed unit cost, and date/time for each entry.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-warm-bakery-inspired-visual-theme-throughout-the-app-warm-cream-and-golden-brown-color-palette-soft-rounded-card-components-friendly-serif-style-headings-and-the-generated-cookie-background-image-rendered-as-a-full-page-background-with-a-semi-transparent-overlay-to-keep-content-readable",
+      "title": "Apply a warm, bakery-inspired visual theme throughout the app: warm cream and golden-brown color palette, soft rounded card components, friendly serif-style headings, and the generated cookie background image rendered as a full-page background with a semi-transparent overlay to keep content readable.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-current-costunit-app-ui-with-a-new-scientific-graphing-calculator-interface-branded-as-megacalc-the-app-must-include-a-scientific-calculator-panel-with-buttons-for-standard-arithmetic-operators-trigonometric-functions-sin-cos-tan-and-their-inverses-logarithms-log-ln-exponentiation-x-x-constants-e-factorial-absolute-value-parentheses-and-memory-functions-mc-mr-ms-m-the-display-should-show-the-current-expression-and-computed-result",
+      "title": "Replace the current CostUnit app UI with a new scientific graphing calculator interface branded as 'Megacalc'. The app must include a scientific calculator panel with buttons for standard arithmetic operators, trigonometric functions (sin, cos, tan and their inverses), logarithms (log, ln), exponentiation (x², xⁿ, √), constants (π, e), factorial, absolute value, parentheses, and memory functions (MC, MR, MS, M+). The display should show the current expression and computed result.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-an-interactive-2d-function-graphing-panel-to-megacalc-that-allows-users-to-type-a-mathematical-expression-in-terms-of-x-e-g-sin-x-x-2-2-x-1-and-render-it-as-a-continuous-curve-on-a-zoomable-pannable-cartesian-coordinate-plane-with-labeled-axes-and-gridlines",
+      "title": "Add an interactive 2D function graphing panel to Megacalc that allows users to type a mathematical expression in terms of x (e.g., sin(x), x^2 + 2*x - 1) and render it as a continuous curve on a zoomable, pannable Cartesian coordinate plane with labeled axes and gridlines.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-a-scrollable-history-panel-within-megacalc-showing-the-user-s-previously-graphed-equations-fetched-from-the-backend-with-each-entry-showing-the-equation-string-and-the-date-time-it-was-graphed-clicking-a-history-entry-should-reload-that-equation-into-the-graphing-panel",
+      "title": "Display a scrollable history panel within Megacalc showing the user's previously graphed equations (fetched from the backend), with each entry showing the equation string and the date/time it was graphed. Clicking a history entry should reload that equation into the graphing panel.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-sleek-modern-dark-mode-visual-theme-throughout-megacalc-deep-charcoal-navy-background-neon-accent-highlights-cyan-or-green-monospace-or-tech-style-typography-for-numbers-and-expressions-sharp-cornered-or-subtly-rounded-calculator-buttons-with-hover-press-feedback-and-a-full-page-abstract-math-grid-background-image-rendered-with-a-semi-transparent-overlay-to-maintain-readability",
+      "title": "Apply a sleek, modern dark-mode visual theme throughout Megacalc: deep charcoal/navy background, neon-accent highlights (cyan or green), monospace or tech-style typography for numbers and expressions, sharp-cornered or subtly rounded calculator buttons with hover/press feedback, and a full-page abstract math/grid background image rendered with a semi-transparent overlay to maintain readability.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-restyle-the-megacalc-ui-with-a-blue-and-yellow-color-scheme-replace-the-current-neon-cyan-green-dark-palette-with-deep-blue-tones-navy-midnight-blue-for-backgrounds-and-panels-and-bright-yellow-amber-accents-for-buttons-highlights-active-states-neon-glow-effects-and-interactive-elements-update-css-custom-properties-in-frontend-src-index-css-tailwind-color-tokens-in-frontend-tailwind-config-js-and-all-component-level-tailwind-classes-in-scientificcalculator-tsx-graphingpanel-tsx-graphhistory-tsx-and-app-tsx-to-reflect-the-new-palette-consistently",
+      "title": "Restyle the Megacalc UI with a blue and yellow color scheme: replace the current neon-cyan/green dark palette with deep blue tones (navy/midnight blue) for backgrounds and panels, and bright yellow/amber accents for buttons, highlights, active states, neon glow effects, and interactive elements. Update CSS custom properties in frontend/src/index.css, Tailwind color tokens in frontend/tailwind.config.js, and all component-level Tailwind classes in ScientificCalculator.tsx, GraphingPanel.tsx, GraphHistory.tsx, and App.tsx to reflect the new palette consistently.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-5",
+      "summary": "Scientific graphing calculator with standard scientific functions and the ability to graph mathematical equations.",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Update the backend to store a history of graphed equations per user, with each record containing the equation string and the timestamp when it was graphed. Expose functions to save a new graphed equation and retrieve the user's graphing history.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-9",
+      "summary": "Change the calculator color scheme to a mix of blue and yellow colors.",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "CostUnit",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

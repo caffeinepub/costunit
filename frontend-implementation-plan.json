@@ -1,0 +1,52 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Change Megacalc color scheme to blue and yellow",
+  "requirements": [
+    {
+      "id": "REQ-10",
+      "summary": "Replace the current neon-cyan/green dark palette with deep blue and bright yellow/amber accents throughout the Megacalc UI",
+      "acceptanceCriteria": [
+        "The app background uses deep blue (navy or midnight blue) tones instead of the previous charcoal/green palette.",
+        "Accent colors for buttons, highlights, borders, and glow effects use yellow or amber instead of cyan/green.",
+        "Calculator buttons display blue backgrounds with yellow text or yellow backgrounds with blue text consistently.",
+        "Hover and press states on buttons use blue/yellow variants (e.g., lighter blue on hover, deeper yellow on press).",
+        "The graphing panel axis lines, gridlines, and curve colors are updated to fit the blue/yellow theme.",
+        "The history panel header and entry highlights use the new blue/yellow palette.",
+        "No cyan or green accent colors remain visible anywhere in the UI."
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Replace the current neon-cyan/green CSS custom properties with deep blue (navy/midnight blue) base colors and bright yellow/amber accent colors. Update --primary, --secondary, --accent, --muted, --card, --border, and --ring color tokens in both light and dark themes to reflect the blue/yellow palette. Ensure neon glow utility classes reference the new yellow accent colors."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Update the extended color tokens to use deep blue tones for backgrounds/panels and yellow/amber for accents. Replace any cyan, green, or emerald color references with navy, midnight blue, yellow, and amber equivalents. Update neon box-shadow utilities to use yellow glow colors instead of cyan/green."
+        },
+        {
+          "path": "frontend/src/components/ScientificCalculator.tsx",
+          "operation": "modify",
+          "description": "Replace all Tailwind color classes (bg-*, text-*, border-*, hover:*, active:*) with blue/yellow palette equivalents. Use deep blue backgrounds for calculator body and buttons, yellow/amber for button text or yellow button backgrounds with blue text. Update hover states to use lighter blue or deeper yellow. Ensure all interactive elements reflect the new color scheme consistently."
+        },
+        {
+          "path": "frontend/src/components/GraphingPanel.tsx",
+          "operation": "modify",
+          "description": "Update Tailwind color classes for the panel container, controls, and buttons to use deep blue backgrounds and yellow accents. Modify canvas rendering code to use blue/yellow colors for axis lines, gridlines, curve rendering, and labels. Replace any cyan or green stroke/fill colors with yellow or amber equivalents."
+        },
+        {
+          "path": "frontend/src/components/GraphHistory.tsx",
+          "operation": "modify",
+          "description": "Replace Tailwind color classes for the history panel header, entry backgrounds, hover states, and highlights with deep blue and yellow/amber tones. Ensure scrollable list entries use blue backgrounds with yellow accents for active/hover states, removing all cyan/green colors."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Update Tailwind color classes for the main app container, header, footer, and layout backgrounds to use deep blue tones. Replace any cyan/green accent colors in the branded header and footer with yellow/amber. Ensure the two-column layout reflects the new blue/yellow theme consistently. Wire in the generated image frontend/public/assets/generated/math-grid-bg-blue-yellow.dim_1920x1080.png as a background asset for the main app container or header section."
+        }
+      ]
+    }
+  ]
+}

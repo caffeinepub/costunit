@@ -1,0 +1,11 @@
+{
+  "frontend/src/index.css": "Megacalc dark-mode theme with deep navy/midnight blue OKLCH palette, bright yellow primary and blue accent colors, Share Tech Mono + Orbitron + Inter fonts, blue-yellow background image, and yellow/blue neon glow utility classes.",
+  "frontend/tailwind.config.js": "Updated Tailwind config with Megacalc tech fonts, deep blue/yellow color tokens, sharp border-radius, and yellow/blue neon glow box-shadow utilities replacing the previous cyan/green scheme.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for equation history — useGetEquationHistory fetches saved equations (newest-first) and useSaveGraphedEquation mutation saves a new equation with cache invalidation.",
+  "frontend/src/components/Calculator.tsx": "Calculator form component with total cost, quantity, and unit label inputs, validation, result display, and backend save via useAddCalculation mutation.",
+  "frontend/src/components/CalculationHistory.tsx": "Scrollable history list component displaying past calculations with formatted timestamps, loading skeletons, and an empty state message.",
+  "frontend/src/App.tsx": "Root Megacalc app component using the updated blue/yellow theme tokens for header, layout labels, footer, and background — wired to the new math-grid-bg-blue-yellow background asset.",
+  "frontend/src/components/ScientificCalculator.tsx": "Full scientific calculator with deep blue button backgrounds, yellow text accents, yellow equals button with glow, and blue/yellow themed display — all cyan/green colors replaced.",
+  "frontend/src/components/GraphingPanel.tsx": "Interactive 2D graphing panel with deep navy canvas background, yellow X-axis and blue Y-axis, yellow/blue curve color palette, and blue/yellow styled controls and legend.",
+  "frontend/src/components/GraphHistory.tsx": "Scrollable history panel with deep blue backgrounds, yellow accent dots and text highlights, and blue/yellow hover states — all cyan/green colors replaced."
+}

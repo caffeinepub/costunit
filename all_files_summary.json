@@ -1,0 +1,21 @@
+{
+  "backend/main.mo": "Main Motoko actor implementing a scientific calculator backend with user profile management, equation history storage, and role-based access control via MixinAuthorization.",
+  "feature_evidence.json": "Feature evidence report documenting the blue/yellow UI restyle of Megacalc, listing affected frontend files and components with high confidence.",
+  "frontend-file-summaries.txt": "JSON map of frontend file paths to short summaries describing the blue/yellow Megacalc theme updates across CSS, Tailwind config, and React components.",
+  "frontend/index.css": "Base Tailwind CSS file defining OKLCH-based CSS custom properties for light and dark themes used by shadcn-ui components.",
+  "frontend/index.html": "Minimal HTML entry point titled 'CostUnit' that mounts the React app at the root div.",
+  "frontend/src/App.tsx": "Root Megacalc app component that composes the ScientificCalculator, GraphingPanel, and GraphHistory into a two-column layout with a sticky header and footer.",
+  "frontend/src/components/CalculationHistory.tsx": "Empty file with no content.",
+  "frontend/src/components/Calculator.tsx": "Empty file with no content.",
+  "frontend/src/components/GraphHistory.tsx": "Scrollable equation history panel styled with deep blue/yellow OKLCH colors that fetches saved equations and allows reloading them into the graphing panel.",
+  "frontend/src/components/GraphingPanel.tsx": "Interactive 2D canvas graphing panel with a deep navy background, yellow X-axis, blue Y-axis, and a yellow/blue curve color palette, supporting multiple equations, zoom, pan, and save.",
+  "frontend/src/components/ScientificCalculator.tsx": "A React scientific calculator component with a full button layout (digits, operators, trig/log functions, memory, constants) and an expression evaluator that parses and computes results using Math functions and factorial support.",
+  "frontend/src/hooks/useActor.ts": "A React hook that creates and caches an ICP backend actor (authenticated or anonymous) using React Query, and invalidates dependent queries whenever the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides an InternetIdentityProvider and useInternetIdentity hook for managing DFINITY Internet Identity authentication, including login, logout, and identity persistence via AuthClient.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching equation history from the backend and saving a graphed equation, with cache invalidation on mutation success.",
+  "frontend/src/index.css": "Global CSS file that imports fonts, configures Tailwind, defines a blue/yellow OKLCH design token palette, and adds custom utility classes for neon glow effects and calculator button styles.",
+  "frontend/src/main.tsx": "Application entry point that mounts the React app wrapped in QueryClientProvider and InternetIdentityProvider.",
+  "frontend/src/utils/urlParams.ts": "Utility functions for reading URL query parameters (including from hash-based routes), persisting them to sessionStorage, and removing sensitive parameters from the URL hash without a page reload.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration extending the default theme with custom OKLCH color tokens, Orbitron/Inter/Share Tech Mono fonts, neon box shadows, and animation keyframes for accordion and neon pulse effects.",
+  "project_state.json": "Tracks the state of the Megacalc scientific graphing calculator project, including schema version, feature list with IDs and requirements, architectural notes, and image requirements."
+}

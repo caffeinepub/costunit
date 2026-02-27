@@ -1,0 +1,29 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-restyle-the-megacalc-ui-with-a-blue-and-yellow-color-scheme-replace-the-current-neon-cyan-green-dark-palette-with-deep-blue-tones-navy-midnight-blue-for-backgrounds-and-panels-and-bright-yellow-amber-accents-for-buttons-highlights-active-states-neon-glow-effects-and-interactive-elements-update-css-custom-properties-in-frontend-src-index-css-tailwind-color-tokens-in-frontend-tailwind-config-js-and-all-component-level-tailwind-classes-in-scientificcalculator-tsx-graphingpanel-tsx-graphhistory-tsx-and-app-tsx-to-reflect-the-new-palette-consistently",
+      "featureTitle": "Restyle the Megacalc UI with a blue and yellow color scheme: replace the current neon-cyan/green dark palette with deep blue tones (navy/midnight blue) for backgrounds and panels, and bright yellow/amber accents for buttons, highlights, active states, neon glow effects, and interactive elements. Update CSS custom properties in frontend/src/index.css, Tailwind color tokens in frontend/tailwind.config.js, and all component-level Tailwind classes in ScientificCalculator.tsx, GraphingPanel.tsx, GraphHistory.tsx, and App.tsx to reflect the new palette consistently.",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/GraphHistory.tsx",
+        "frontend/src/components/GraphingPanel.tsx",
+        "frontend/src/components/ScientificCalculator.tsx",
+        "frontend/src/index.css",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0",
+        "authorization@4.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    }
+  ]
+}
